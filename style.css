@@ -1,0 +1,33 @@
+:root{--bg:#0f172a;--card:#1e293b;--accent:#22d3ee;--danger:#f87171;--text:#e2e8f0;--muted:#94a3b8;--border:#334155}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);min-height:100vh;min-height:100dvh;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.app{max-width:480px;margin:0 auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+h1{font-size:22px;font-weight:700}
+.ghost{background:transparent;border:1px solid var(--border);color:var(--text);padding:6px 12px;border-radius:8px;font-size:13px;cursor:pointer}
+.ghost.small{padding:4px 8px;font-size:12px}
+.status-card{background:var(--card);border-radius:16px;padding:20px;margin-bottom:16px;border:1px solid var(--border)}
+.status-label{font-size:13px;color:var(--muted);margin-bottom:4px}
+.status-value{font-size:32px;font-weight:700;margin-bottom:4px}
+.status-sub{font-size:14px;color:var(--muted);margin-bottom:16px}
+.big-btns{display:flex;gap:12px}
+button.primary,button.danger{flex:1;padding:14px;border:none;border-radius:12px;font-size:16px;font-weight:600;cursor:pointer;color:#0f172a}
+button.primary{background:var(--accent)}
+button.danger{background:var(--danger)}
+button:active{transform:scale(.98)}
+.stats{display:flex;gap:10px;margin-bottom:16px}
+.stat{flex:1;background:var(--card);border-radius:12px;padding:12px;text-align:center;border:1px solid var(--border)}
+.stat-num{font-size:18px;font-weight:700}
+.stat-label{font-size:12px;color:var(--muted);margin-top:4px}
+.history h2{font-size:16px;margin-bottom:8px}
+.history-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.list{list-style:none}
+.list li{background:var(--card);border-radius:10px;padding:12px;margin-bottom:8px;border:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}
+.list .main{font-size:14px}
+.list .sub{font-size:12px;color:var(--muted);margin-top:2px}
+.list .dur{font-size:15px;font-weight:600;color:var(--accent)}
+.empty{text-align:center;color:var(--muted);padding:24px;font-size:14px}
+@media (prefers-color-scheme:light){
+:root{--bg:#f1f5f9;--card:#ffffff;--text:#0f172a;--muted:#64748b;--border:#e2e8f0}
+button.primary,button.danger{color:#fff}
+}
